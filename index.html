@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ATM Machine</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="atm-container">
+    <!-- Heading screen -->
+    <div id="headingContainer">
+      <h2 id="heading">Welcome to ATM</h2>
+      <button id="inserted" onclick="inserted()">Insert Card</button>
+      <u><i><b>pin is : 321</b></i></u>
+    </div>
+
+    <!-- Pin screen -->
+    <div id="pinContainer" class="hidden">
+      <h2>Enter PIN</h2>
+      <input type="password" id="pinCheck" placeholder="Enter PIN">
+      <br>
+      <button onclick="pinSubmit()">Submit</button>
+      <button onclick="backToHeadingContainer()">Cancel</button>
+    </div>
+
+    <!-- Main Menu -->
+    <div id="mainContainer" class="hidden">
+      <h2>Main Menu</h2>
+      <button onclick="withdrawAmount()">Withdraw</button>
+      <button onclick="depositAmount()">Deposit</button>
+      <button onclick="balanceInquery()">Balance Inquiry</button>
+      <button onclick="backToHeadingContainer()">Exit</button>
+    </div>
+
+    <!-- Withdraw -->
+    <div id="withdrawAmountContainer" class="hidden">
+      <h2>Withdraw</h2>
+      <input type="number" id="withdrawInput" placeholder="Enter amount">
+      <br>
+      <button onclick="withdraw()">Confirm</button>
+      <button onclick="backToMenu()">Back</button>
+    </div>
+
+    <!-- Deposit -->
+    <div id="depositAmountContainer" class="hidden">
+      <h2>Deposit</h2>
+      <input type="number" id="depositInput" placeholder="Enter amount">
+      <br>
+      <button onclick="deposit()">Confirm</button>
+      <button onclick="backToMenu()">Back</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
